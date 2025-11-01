@@ -1,0 +1,69 @@
+/* Overall layout */
+.app-container {
+  display: flex;
+  height: 100vh; /* Full viewport height */
+  background-color: #121212; /* dark background for the rest */
+  color: #fff;
+  overflow: hidden;
+}
+
+/* Sidebar styling */
+.sidebar {
+  width: 220px;
+  background: linear-gradient(180deg, #0f172a, #1e293b);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 25px 0;
+  height: 100vh; /* ensures it fills the entire height */
+  position: fixed; /* stays in place */
+  top: 0;
+  left: 0;
+}
+
+/* Logo and heading */
+.sidebar .logo {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+.sidebar h2 {
+  font-size: 20px;
+  color: #fff;
+  margin-bottom: 40px;
+}
+
+/* Navigation links */
+.sidebar nav ul {
+  list-style: none;
+  padding: 0;
+  width: 100%;
+}
+.sidebar nav li {
+  margin: 15px 0;
+  text-align: center;
+}
+.sidebar nav a {
+  text-decoration: none;
+  color: #d1d5db;
+  font-weight: 500;
+  display: block;
+  padding: 10px;
+  transition: all 0.3s ease;
+}
+.sidebar nav a:hover {
+  background-color: #334155;
+  color: #fff;
+  border-radius: 6px;
+}
+
+/* Main area */
+.main-content {
+  margin-left: 220px; /* leaves space for sidebar */
+  flex: 1;
+  background-color: #121212;
+  padding: 20px;
+  overflow-y: auto;
+  height: 100vh;
+}
